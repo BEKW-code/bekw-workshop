@@ -1,0 +1,11 @@
+Reference,Part or requirement,Role,Release status,Reference URL
+PV1,Adafruit 200 6 V class solar panel,Tabletop illumination source only,Bench candidate; verify nameplate and V_OC,https://www.adafruit.com/product/200
+U1,Adafruit 4755 BQ24074 breakout,Solar-charge and power-path evaluation,Bench candidate,https://www.adafruit.com/product/4755
+B1,Protected 4.2 V charge termination 1S pack,Storage and output reserve,Open; verify charge discharge thermal limits and size,
+TH1,Pack-matched 10 kOhm NTC,Charger battery-temperature feedback,Open; verify curve and mounting,
+F1,DC-rated rail protection,Interrupt fault upstream of boost,Open; size with pack and wiring,
+S1,DC-rated physical switch,Manual boost isolation,Open; size with measured input current,
+U2,Pololu 4941 U3V16F5 5 V boost,Boost from protected OUT rail,Bench candidate only; needs independent protection,https://www.pololu.com/product/4941
+U3,5 V protected disconnect with current-limit and reverse block,Protect boost and port,Open; validate coordination before connecting phone,
+U4,TI TPS25810EVM-745,USB-C source CC and VBUS control,Bench candidate; verify STD output on actual load,https://www.ti.com/tool/TPS25810EVM-745
+J1,USB-C to USB-C cable,Phone connection,Qualified cable after dummy-load tests,

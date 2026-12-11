@@ -1,0 +1,23 @@
+{
+  "units": "mm",
+  "body_nominal": [
+    71.6,
+    147.6,
+    7.8
+  ],
+  "pv_gross_bounding_rectangle_cm2": 58.74,
+  "pv_face_area_cm2": 58.70566370614359,
+  "rear_stack": 6.0,
+  "rear_target": 5,
+  "step_solids_verified": 8,
+  "solid_overlap_mm3": {
+    "phone_bumper": 0,
+    "battery_board": 0,
+    "pv_camera": 0
+  },
+  "known_geometry_assumptions": [
+    "corner radii",
+    "camera and control positions",
+    "energy component envelopes"
+  ]
+}

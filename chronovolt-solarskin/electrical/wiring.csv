@@ -1,0 +1,16 @@
+Net,From,To,Notes
+PV_POS,PV1 positive,U1 DC input positive,Check polarity and open-circuit voltage
+GND,PV1 negative,U1 DC ground,Common return
+BAT_POS,B1 protected positive,U1 BATT positive,Check connector polarity
+GND,B1 protected negative,U1 BATT ground,Common return
+NTC,TH1 lead 1,U1 THERM,Configure THERM jumper per vendor guide
+GND,TH1 lead 2,U1 GND,Common return
+SYS_POS,U1 LOAD positive,F1 input,Measure system rail here
+SYS_FUSED,F1 output,S1 input,Select protection to match pack and leads
+BOOST_IN,S1 output,U2 VIN,Manual physical isolation
+GND,U1 LOAD ground,U2 GND,Common return
+BOOST_5V,U2 VOUT,U3 input,Protected stage is a design gate
+PORT_5V,U3 output,U4 J4 outer contact,Center-negative EVM input per TI guide
+GND,U2 GND,U3 ground,Common return
+GND,U3 ground,U4 J4 center contact,Verify barrel polarity before power
+USB_C,U4 receptacle,J1 cable to test load or phone,Do not hardwire VBUS or CC to the phone

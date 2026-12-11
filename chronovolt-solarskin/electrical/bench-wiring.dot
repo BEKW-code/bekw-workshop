@@ -1,0 +1,24 @@
+digraph Bench {
+ graph [rankdir=TB, pad=.3, nodesep=.4, ranksep=.53, bgcolor="white", fontname="Helvetica", label="CHRONOVOLT SOLARSKIN A0 · SUNSPARK BENCH WIRING\nModule-level diagram", labelloc=t, fontsize=20];
+ node [shape=box,style="rounded,filled",fillcolor="#edf4f1",color="#497469",fontname="Helvetica",margin=".17,.11"];
+ edge [color="#335750",fontname="Helvetica",fontsize=10];
+ pv [label="PV1 · solar panel"];
+ pack [label="B1 · Protected 1S pack"];
+ ntc [label="TH1 · Pack NTC"];
+ charger [label="U1 · BQ24074 breakout"];
+ gate [label="F1 · Rail protection\nS1 · Manual disconnect"];
+ boost [label="U2 · 5 V boost"];
+ protection [label="U3 · 5 V protection and reverse block\nPart to qualify",fillcolor="#ffefcf"];
+ usb [label="U4 · TPS25810 USB-C source\nSTD mode"];
+ load [label="USB meter → electronic load\nPhone after bench gates"];
+ ground [label="Common return: PV−, BAT−, NTC return, LOAD−, U2/U3 GND, J4 center",shape=note,fillcolor="#f3f3f3"];
+ pv -> charger [label="PV+ → DC+"];
+ pack -> charger [label="BAT+ ↔ BATT+"];
+ ntc -> charger [label="NTC → THERM"];
+ charger -> gate [label="LOAD+"];
+ gate -> boost [label="Switched rail → VIN"];
+ boost -> protection [label="VOUT"];
+ protection -> usb [label="J4 outer +5 V"];
+ usb -> load [label="USB-C cable"];
+ load -> ground [style=invis];
+}

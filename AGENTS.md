@@ -2,6 +2,14 @@
 
 Read [the Sovereign Collaboration & Development Standard](BEKW-COLLABORATION-STANDARD.md) and the relevant entries in [ERRATA](ERRATA.md) before changing project work. Inspect the current spec, original references, and existing implementation. Carry forward the last verified state and any open acceptance gates.
 
+## Fabrication-first
+
+Start with what the part, tool, or circuit must do. Establish the loads, interfaces, tolerances, materials, and operating conditions that matter to the job. Commercial availability is a sourcing detail. A blank catalog entry never settles feasibility.
+
+When a suitable part or tool is missing, work out a fabrication route. Design the part, circuit, jig, die, fixture, or test rig the job calls for. Identify the hardest unproven assumption, make the simplest prototype that tests it, and record what the measurement says. State actual physical or shop constraints with evidence. Leave enough detail for another builder to reproduce and improve the result.
+
+**If the tool doesn't exist, we build the tool.**
+
 ## Checks that prevent repeat failures
 
 1. **Name the deliverable and test the hard dependency first.** Identify the input, the intended workflow, the actual output, and how Keth’ar will open or use it. Test that chain before spending time on secondary features. For Resonance Forge, apply Appendices A and B of the standard. Start from a permitted creator-shared Suno link and verify accessible synchronized illustrated playback. An unpublished track may still have a permitted share link. An upload is a diagnostic test of downstream steps.

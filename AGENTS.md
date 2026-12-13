@@ -20,3 +20,5 @@ When a suitable part or tool is missing, work out a fabrication route. Design th
 6. **Record the failure and the changed procedure.** Preserve history, including partial archives and their limitations. Record the request, observed output, consequence, correction, verification, and remaining blocker. Close an entry only when evidence meets its original acceptance gate. Keep intent, build status, and verification distinct. Avoid using the user as the first reviewer of a defect already visible in the output.
 
 Give the next collaborator enough information to reproduce the last verified result and know where to start. Best Build Wins.
+
+For Velanthra song work, consult [the arrangement and production notes](music/VELANTHRA.md) and use the song-specific voice assignments and performance cues.

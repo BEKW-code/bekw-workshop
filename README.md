@@ -13,6 +13,7 @@
 - [AIRFOLD Compact CAD ZIP](AIRFOLD-Compact-29C.zip)
 - [Zoé Pink Crown PNG](Zoe-Pink-Crown.png)
 - [Eden Commons U.S. reuse heat map](eden-commons/README.md)
+- [NEXERATH design baseline and reference art](nexerath/README.md)
 
 ## Working records
 

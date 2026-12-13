@@ -22,3 +22,7 @@ When a suitable part or tool is missing, work out a fabrication route. Design th
 Give the next collaborator enough information to reproduce the last verified result and know where to start. Best Build Wins.
 
 For Velanthra song work, consult [the arrangement and production notes](music/VELANTHRA.md) and use the song-specific voice assignments and performance cues.
+
+## Saving deliverables
+
+When we make a new deliverable, ask Keth’ar whether he wants it saved to the private workshop repo. An explicit request to save that deliverable already answers the question. When saving approved work, include a direct link to the saved file or folder and add it to the root README index where it helps retrieval. Verify the remote branch before reporting it saved.

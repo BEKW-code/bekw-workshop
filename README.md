@@ -6,6 +6,7 @@ Each ZIP includes the editable Blender project, both renders, and the motion cli
 
 | Study | Full render | Download |
 |---|---|---|
+| [NX-01 · Thermal Pulse Reliquary](nexerath/thermal-reliquary/README.md) | [PNG](nexerath/thermal-reliquary/Thermal%20Pulse%20Reliquary.png) | [ZIP](nexerath/thermal-reliquary/NX-01-Thermal-Pulse-Reliquary.zip) |
 | [NX-02 · Convection Lantern Spire](nexerath/convection-spire/README.md) | [PNG](nexerath/convection-spire/Convection%20Lantern%20Spire.png) | [ZIP](nexerath/convection-spire/NX-02-Convection-Lantern-Spire.zip) |
 | [NX-03 · Ripple Choir Basin](nexerath/ripple-choir/README.md) | [PNG](nexerath/ripple-choir/Ripple%20Choir%20Basin.png) | [ZIP](nexerath/ripple-choir/NX-03-Ripple-Choir.zip) |
 | [NX-04 · Vibration Reed Garden](nexerath/reed-garden/README.md) | [PNG](nexerath/reed-garden/Vibration%20Reed%20Garden.png) | [ZIP](nexerath/reed-garden/NX-04-Vibration-Reed-Garden.zip) |

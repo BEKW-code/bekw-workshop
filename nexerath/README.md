@@ -1,5 +1,7 @@
 # NEXERATH — locked design baseline
 
+[View the Blender sculpture index](../README.md#nexerath-blender-sculptures) for renders and editable downloads.
+
 These source versions are the basis for future NEXERATH work. Preserve them as supplied. Record subsequent revisions under new versions with their evidence and provenance.
 
 | Reference | Role |

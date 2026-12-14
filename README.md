@@ -1,5 +1,16 @@
 # BEKW Workshop
 
+## NEXERATH Blender sculptures
+
+Each ZIP includes the editable Blender project, both renders, and the motion clip.
+
+| Study | Full render | Download |
+|---|---|---|
+| [NX-02 · Convection Lantern Spire](nexerath/convection-spire/README.md) | [PNG](nexerath/convection-spire/Convection%20Lantern%20Spire.png) | [ZIP](nexerath/convection-spire/NX-02-Convection-Lantern-Spire.zip) |
+| [NX-03 · Ripple Choir Basin](nexerath/ripple-choir/README.md) | [PNG](nexerath/ripple-choir/Ripple%20Choir%20Basin.png) | [ZIP](nexerath/ripple-choir/NX-03-Ripple-Choir.zip) |
+| [NX-05 · Radiant Bloom Array](nexerath/radiant-bloom/README.md) | [PNG](nexerath/radiant-bloom/Radiant%20Bloom%20Array.png) | [ZIP](nexerath/radiant-bloom/NX-05-Radiant-Bloom-Array.zip) |
+| [NX-07 · Rain Spiral Oracle](nexerath/rain-oracle/README.md) | [PNG](nexerath/rain-oracle/Rain%20Spiral%20Oracle.png) | [ZIP](nexerath/rain-oracle/NX-07-Rain-Spiral-Oracle.zip) |
+
 ## Landfill maps
 
 | Project | View the maps | Get the editable files |

@@ -9,5 +9,5 @@ Seven concepts pairing low-boiling working fluids with thick reclaimed glass. Se
 | 03 | [Thirst Clock](thirst-clock/README.md) | A heat-driven diaphragm moves small doses of stored rainwater from a cistern to raised nursery trays. |
 | 04 | [Glasswright's Kiln](glasswrights-kiln/README.md) | A passive two-phase loop transfers spare collector heat to a low-temperature herb drying cabinet. |
 | 05 | [Nightwell](nightwell/README.md) | A roof panel rejects heat to the night sky through a sealed two-phase loop to pre-cool a water store for the next day. |
-| 06 | Cool Arm | A boiling-and-condensing heat pipe carries heat away from a sunlit public handrail to a shaded fin bank. |
+| 06 | [Cool Arm](cool-arm/README.md) | A boiling-and-condensing heat pipe carries heat away from a sunlit public handrail to a shaded fin bank. |
 | 07 | Heat Scribe | A phase-change bellows drives a mechanical stylus that records the daily high on a replaceable chart for growers. |

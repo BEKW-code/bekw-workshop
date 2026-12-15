@@ -11,3 +11,5 @@ The Copper Family shares a modular electromagnetic generator platform across sev
 [FW-03 · Copper Lung](copper-lung/README.md) · [Blender bundle](copper-lung/Copper-Lung.zip) · [Motion study](copper-lung/Copper-Lung-Motion.mp4)
 
 [FW-04 · Copper Pendulum](copper-pendulum/README.md) · [Blender bundle](copper-pendulum/Copper-Pendulum.zip) · [Motion study](copper-pendulum/Copper-Pendulum-Motion.mp4)
+
+[FW-05 · Copper Blossom](copper-blossom/README.md) · [Blender bundle](copper-blossom/Copper-Blossom.zip) · [Motion study](copper-blossom/Copper-Blossom-Motion.mp4)

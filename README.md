@@ -9,6 +9,7 @@
 | [Wind 03 · Pond Lung](nexerath/wind/pond-lung/README.md) | [PNG](nexerath/wind/pond-lung/Pond%20Lung.png) | [ZIP](nexerath/wind/pond-lung/Pond-Lung.zip) |
 | [Wind 04 · Drying Cloister](nexerath/wind/drying-cloister/README.md) | [PNG](nexerath/wind/drying-cloister/Drying%20Cloister.png) | [ZIP](nexerath/wind/drying-cloister/Drying-Cloister.zip) |
 | [Wind 05 · Granary Mill](nexerath/wind/granary-mill/README.md) | [PNG](nexerath/wind/granary-mill/Granary%20Mill.png) | [ZIP](nexerath/wind/granary-mill/Granary-Mill.zip) |
+| [Wind 06 · Chaff Bridge](nexerath/wind/chaff-bridge/README.md) | [PNG](nexerath/wind/chaff-bridge/Chaff%20Bridge.png) | [ZIP](nexerath/wind/chaff-bridge/Chaff-Bridge.zip) |
 
 ## NEXERATH Blender sculptures
 

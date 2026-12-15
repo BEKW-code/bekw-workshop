@@ -1,5 +1,9 @@
 # BEKW Workshop
 
+## NEXERATH Heat
+
+[Seven phase-change studies](nexerath/heat/README.md), starting with The Shade Organ.
+
 ## NEXERATH Wind
 
 [The Wind Commons illustration](nexerath/wind/wind-commons/README.md) brings all seven machines together in one rail-linked village.

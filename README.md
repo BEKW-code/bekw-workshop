@@ -1,5 +1,9 @@
 # BEKW Workshop
 
+## #32 FLUXWEAVE
+
+[The Copper Family and FW-A0 bench package](fluxweave/README.md)
+
 ## NEXERATH Heat
 
 [Seven phase-change studies](nexerath/heat/README.md), starting with The Shade Organ.

@@ -10,6 +10,7 @@
 | [Wind 04 · Drying Cloister](nexerath/wind/drying-cloister/README.md) | [PNG](nexerath/wind/drying-cloister/Drying%20Cloister.png) | [ZIP](nexerath/wind/drying-cloister/Drying-Cloister.zip) |
 | [Wind 05 · Granary Mill](nexerath/wind/granary-mill/README.md) | [PNG](nexerath/wind/granary-mill/Granary%20Mill.png) | [ZIP](nexerath/wind/granary-mill/Granary-Mill.zip) |
 | [Wind 06 · Chaff Bridge](nexerath/wind/chaff-bridge/README.md) | [PNG](nexerath/wind/chaff-bridge/Chaff%20Bridge.png) | [ZIP](nexerath/wind/chaff-bridge/Chaff-Bridge.zip) |
+| [Wind 07 · Gale Hoist](nexerath/wind/gale-hoist/README.md) | [PNG](nexerath/wind/gale-hoist/Gale%20Hoist.png) | [ZIP](nexerath/wind/gale-hoist/Gale-Hoist.zip) |
 
 ## NEXERATH Blender sculptures
 

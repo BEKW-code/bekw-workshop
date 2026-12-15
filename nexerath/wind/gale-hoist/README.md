@@ -5,3 +5,5 @@ A goods-lift concept with a two-stage copper scoop rotor, limestone arch, windin
 [Complete ZIP](Gale-Hoist.zip)
 
 [Gale Hoist](Gale%20Hoist.blend) · [Gale Hoist](Gale%20Hoist.png) · [Drum and Goods Cradle](Drum%20and%20Goods%20Cradle.png) · [Gale-Hoist-Motion](Gale-Hoist-Motion.mp4) · [Gale Hoist Study](Gale%20Hoist%20Study.md)
+
+[Variation · Gale Escapement](../gale-escapement/README.md)

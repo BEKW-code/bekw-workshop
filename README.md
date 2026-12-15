@@ -12,6 +12,8 @@
 | [Wind 06 · Chaff Bridge](nexerath/wind/chaff-bridge/README.md) | [PNG](nexerath/wind/chaff-bridge/Chaff%20Bridge.png) | [ZIP](nexerath/wind/chaff-bridge/Chaff-Bridge.zip) |
 | [Wind 07 · Gale Hoist](nexerath/wind/gale-hoist/README.md) | [PNG](nexerath/wind/gale-hoist/Gale%20Hoist.png) | [ZIP](nexerath/wind/gale-hoist/Gale-Hoist.zip) |
 
+**Wind 07 variation** · [Gale Escapement](nexerath/wind/gale-escapement/README.md) · [PNG](nexerath/wind/gale-escapement/Gale%20Escapement.png) · [ZIP](nexerath/wind/gale-escapement/Gale-Escapement.zip)
+
 ## NEXERATH Blender sculptures
 
 Each ZIP includes the editable Blender project, both renders, and the motion clip.

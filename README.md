@@ -39,6 +39,8 @@ Each ZIP includes the editable Blender project, both renders, and the motion cli
 
 ## Art and other builds
 
+[Windveil concept sheet](windveil/Windveil%20Concept%20Sheet.png) · Porch Pod and Court Span portable warming windbreaks.
+
 - [Original AIRFOLD cat doodle PNG](art/AIRFOLD-Cat-Doodle.png)
 - [AIRFOLD Compact CAD ZIP](AIRFOLD-Compact-29C.zip)
 - [Zoé Pink Crown PNG](Zoe-Pink-Crown.png)

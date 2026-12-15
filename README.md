@@ -2,6 +2,8 @@
 
 ## NEXERATH Wind
 
+[The Wind Commons illustration](nexerath/wind/wind-commons/README.md) brings all seven machines together in one rail-linked village.
+
 | Study | Full render | Download |
 |---|---|---|
 | [Wind 01 · Windwell](nexerath/wind/windwell/README.md) | [PNG](nexerath/wind/windwell/Windwell.png) | [ZIP](nexerath/wind/windwell/Windwell.zip) |

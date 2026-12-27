@@ -1,0 +1,76 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Vaeltharyn Weave</title>
+<style>body{background:#07191f;color:#efe1b9;margin:5vw auto;width:90%;max-width:960px;font:17px/1.55 Georgia}h1{font-weight:400;font-size:clamp(30px,6vw,58px);margin:0}small,output,a{color:#77dcd7}textarea,button,label{background:#102c33;color:inherit;border:1px solid #44716d;border-radius:6px;padding:12px;font:inherit}button,label{cursor:pointer;display:inline-block;margin:6px 4px 6px 0}textarea{width:100%;box-sizing:border-box}svg{width:100%;display:block;max-height:70vh}section{margin:24px 0}output{display:block;white-space:pre-wrap;overflow-wrap:anywhere}</style>
+<small>BEKW  /  THREAD STUDY 01</small><h1>Vaeltharyn Weave</h1>
+<textarea id="msg" aria-label="Message" maxlength="512">We don't do easy!</textarea>
+<section id="art"></section><button id="save">Save SVG</button><label>Read SVG<input hidden type=file id="file" accept=".svg"></label>
+<output id="statusLine"></output>
+<details><summary>How to read the thread</summary>Each flower holds up to eight UTF-8 bytes. Start at noon, clockwise, left to right then down. Each petal carries four bits. Subtract 50 from its tip radius and divide by 4. Combine pairs, high half first. The last four petals hold a Fletcher-16 check. Each center is the shared starting point of its petals. Export uses 120 mm per flower. The reader accepts this edition’s original SVG paths only. Photos, stitched samples and converted outlines are untested.</details>
+<a href="https://github.com/BEKW-code/bekw-workshop/blob/workshop-downloads/errata/2026-12-26-01.md">Errata ledger</a> · <a href="https://github.com/BEKW-code/bekw-workshop/issues">Errata · review or report</a>
+<script>
+const $=id=>document.getElementById(id)
+function check(bytes){
+ let a=0,b=0
+ for(let n of bytes){a=(a+n)%255;b=(b+a)%255}
+ return [b,a]
+}
+function weave(s){
+ const bytes=[...new TextEncoder().encode(s),...check(new TextEncoder().encode(s))]
+ const count=Math.ceil(bytes.length/8),cols=Math.min(4,count),rows=Math.ceil(count/cols)
+ let out='<svg xmlns="http://www.w3.org/2000/svg" width="'+cols*120+'mm" height="'+rows*120+'mm" viewBox="0 0 '+cols*240+' '+rows*240+'" fill="none" stroke-width="1.5" stroke-linejoin="round">'
+ for(let i=0;i<count;i++){
+  let x=120+240*(i%cols),y=120+240*Math.floor(i/cols)
+  let vals=bytes.slice(i*8,i*8+8).flatMap(n=>[n>>4,n&15])
+  if(i%cols)out+='<line x1="'+(x-240)+'" y1="'+y+'" x2="'+x+'" y2="'+y+'" stroke="#bd9051"/>'
+  vals.forEach((v,j)=>{
+   const angle=2*Math.PI*j/vals.length,r=50+4*v
+   function p(t,d){return [(x+d*Math.sin(angle+t)).toFixed(3),(y-d*Math.cos(angle+t)).toFixed(3)].join(' ')}
+   let w=Math.PI*2/vals.length
+   let d='M '+x+' '+y+' C '+p(-w*.85,r*.42)+' '+p(-w*.34,r*.8)+' '+p(0,r)+' C '+p(w*.58,r*.65)+' '+p(w*.72,r*.26)+' '+x+' '+y+' Z'
+   out+='<path stroke="'+(j%2?'#60dad6':'#edbc70')+'" d="'+d+'"/>'
+  })
+  out+='<circle cx="'+x+'" cy="'+y+'" r="13" stroke="#ffdc93"/>'
+ }
+ return out+'</svg>'
+}
+function read(xml){
+ let doc=new DOMParser().parseFromString(xml,'image/svg+xml'),digits=[]
+ if(doc.querySelector('parsererror'))throw Error()
+ for(let path of doc.querySelectorAll('path')){
+  let n=path.getAttribute('d').match(/-?\d+(?:\.\d+)?/g).map(Number)
+  let v=(Math.hypot(n[6]-n[0],n[7]-n[1])-50)/4
+  if(n.length!==14||Math.abs(v-Math.round(v))>.001||v<-.001||v>15.001)throw Error()
+  digits.push(Math.round(v))
+ }
+ if(digits.length<4||digits.length%2)throw Error()
+ let data=[]
+ for(let i=0;i<digits.length;i+=2)data.push(16*digits[i]+digits[i+1])
+ let tail=data.splice(-2)
+ if(String(check(data))!==String(tail))throw Error()
+ let s=new TextDecoder('utf-8',{fatal:true,ignoreBOM:true}).decode(new Uint8Array(data))
+ let expected=new DOMParser().parseFromString(weave(s),'image/svg+xml')
+ const paths=d=>Array.from(d.querySelectorAll('path'),p=>p.getAttribute('d')).join('|')
+ if(paths(doc)!==paths(expected))throw Error()
+ return s
+}
+let svg
+function draw(){
+ svg=weave($('msg').value)
+ $('art').innerHTML=svg
+ $('statusLine').textContent=read(svg)===$('msg').value?'Verified from paths · '+new TextEncoder().encode($('msg').value).length+' bytes':'Mismatch'
+}
+$('msg').oninput=draw
+$('save').onclick=()=>{
+ let a=document.createElement('a')
+ a.href=URL.createObjectURL(new Blob([svg],{type:'image/svg+xml'}))
+ a.download='Vaeltharyn-Weave.svg';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000)
+}
+$('file').onchange=async e=>{
+ try{
+ let f=e.target.files[0];if(!f||f.size>2500000)throw Error()
+ let s=read(await f.text())
+ $('msg').value=s;draw();$('statusLine').textContent='Recovered · '+s
+ }catch{$('statusLine').textContent='Unreadable or damaged SVG. Current weave preserved.'}
+ e.target.value=''
+}
+draw()
+</script>

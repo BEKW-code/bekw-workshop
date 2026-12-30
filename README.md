@@ -55,6 +55,12 @@ Each ZIP includes the editable Blender project, both renders, and the motion cli
 - [Eden Commons U.S. reuse heat map](eden-commons/README.md)
 - [NEXERATH design baseline and reference art](nexerath/README.md)
 
+
+## Vaeltharyn Weave — Sigil Atelier
+
+- [VW3 offline Forge and raster reader](vaeltharyn-weave-v0.3.html) · [protocol, acceptance gates and test record](VAELTHARYN-WEAVE-VW3.md)
+- [Previous VW2 reference build](vaeltharyn-weave-v0.2.html) (preserved; 512-byte ceiling and SVG-only reading)
+
 ## Working records
 
 - [Workshop instructions](AGENTS.md)

@@ -40,3 +40,7 @@ Best Build Wins.
 ## Independent reader test, Dec 29 follow-up
 
 Claude and Grok recognized structure but did not recover the user-tested image. Grok read the footer yet did not know the geometry. An independent [Python raster decoder](vw3_decode.py) implements the same visible glyph geometry using Pillow and NumPy. It requires the original square raster image and no message, seed, or hidden SVG data. Tested on a new 10-ring lotus test vector: 4,000 and 2,048 px recovered exactly (CRC 89714048); 1,024 and 512 px rejected. This is a measured limitation of this fixture, not proof that Grok received a downscaled image. Blind AI-readable bootstrap and low-resolution recovery remain open.
+
+## Actual transmitted artwork and reader handoff
+
+See the [cumulative transmission log](VAELTHARYN-WEAVE-TRANSMISSION-LOG.md) for actual user-supplied WebP, SVG and saved-page tests, including failed dense-image recovery. The [reader quickstart](VW3-READER-QUICKSTART.md) corrects the obsolete `main` branch link. Tool-assisted pixel recovery is established for those passing specimens; unassisted model readability remains open.

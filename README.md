@@ -59,6 +59,7 @@ Each ZIP includes the editable Blender project, both renders, and the motion cli
 ## Vaeltharyn Weave — Sigil Atelier
 
 - [VW3 offline Forge and raster reader](vaeltharyn-weave-v0.3.html) · [protocol, acceptance gates and test record](VAELTHARYN-WEAVE-VW3.md)
+- [Actual artwork transmission log](VAELTHARYN-WEAVE-TRANSMISSION-LOG.md) · [reader quickstart and correct decoder path](VW3-READER-QUICKSTART.md)
 - [Previous VW2 reference build](vaeltharyn-weave-v0.2.html) (preserved; 512-byte ceiling and SVG-only reading)
 
 ## Working records

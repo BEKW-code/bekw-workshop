@@ -36,3 +36,7 @@ Estimated slot separation in mm is not a verified minimum stroke width. SVG expo
 Download/open standalone HTML locally in a recent browser. Paste text, forge, inspect and verify displayed pixels. Export SVG or PNG; for multiple panels export all via ZIP batches. In Read artwork, select one or more full panel files; SVG is rasterized, PNG read directly. Recover original file only once all pieces pass checksums. Use the errata control to export failure reports.
 
 Best Build Wins.
+
+## Independent reader test, Dec 29 follow-up
+
+Claude and Grok recognized structure but did not recover the user-tested image. Grok read the footer yet did not know the geometry. An independent [Python raster decoder](vw3_decode.py) implements the same visible glyph geometry using Pillow and NumPy. It requires the original square raster image and no message, seed, or hidden SVG data. Tested on a new 10-ring lotus test vector: 4,000 and 2,048 px recovered exactly (CRC 89714048); 1,024 and 512 px rejected. This is a measured limitation of this fixture, not proof that Grok received a downscaled image. Blind AI-readable bootstrap and low-resolution recovery remain open.
